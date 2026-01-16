@@ -1,0 +1,16 @@
+.navegacion{
+    display: flex;
+    background-color: blueviolet;
+}
+.navegacion-enlace{
+    color: beige;
+    font-size: 0.8rem;
+    padding:1.2rem 2.5rem;
+    cursor: pointer;
+
+}
+.footer-parrafo{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.5rem;
+
+}
