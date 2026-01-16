@@ -1,83 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="styles/styles.css">
-</head>
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/reset.css" />
+  </head>
 
-<body>
+  <body>
+    <nav class="navegacion">
+      <div class="logo">
+        <img class="logo-imagen" src="assets/img/HEN-Logo.png" alt="HEN-Logo" />
+      </div>
 
-    <header>
-        <h1> Este es el título principal de mi página web</h1>
+      <div class="navegacion-enlaces">
+        <a class="navegacion-enlace" href="">Home</a>
+        <a class="navegacion-enlace" href="">Generar contraseña</a>
+        <a class="navegacion-enlace" href="">Caja Fuerte</a>
+        <a class="navegacion-enlace" href="">Monitoreo de actividad</a>
+        <a class="navegacion-enlace" href="">Gestión de usuarios</a>
+      </div>
+    </nav>
 
-        <nav class="navegacion">
-        <span>HOME</span>
-        <span>NOTICIAS</span>
-        <span>EL CLIMA</span>
-        </nav>
-    </header>
+    <main class="contenedor-general">
+      <div class="contenedor-texto">
+        <div class="encabezado-principal">
+          <p>Seguridad personalizada y efectiva</p>
+        </div>
 
-    <main>
+        <div class="texto-principal">
+          <p>Henry</p>
 
-        <img src="./images.jpg" />
+          <div class="texto-amarillo">
+            <p>Security SAS</p>
+          </div>
+        </div>
 
-        <section>
-            <h2>Este es un título de una sección de noticias</h2>
+        <p class="slogan">Protegemos tus datos, impulsamos tu confianza.</p>
+      </div>
 
-            <article>
-
-                <h3>Esta es la noticia N°1</h3>
-
-                <div>
-                    <p>Este será el primer párrafo de mi noticia y es una noticia muy importante.</p>
-                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe quibusdam, autem amet alias,
-                        aspernatur illum, sit quis enim voluptas asperiores sunt totam culpa voluptatibus modi fugit
-                        ratione accusantium. Commodi, aut?</p>
-                </div>
-
-
-            </article>
-            <hr />
-            <article>
-
-                <h3>Esta es la noticia N°2</h3>
-                <p>Este es un listado de cosas importantes para esta noticia</p>
-
-                <ol>
-                    <li>Este es el item</li>
-                    <li>Este es el item</li>
-                    <li>Este es el item</li>
-                </ol>
-
-            </article>
-            <hr />
-            <article>
-
-                <h3>Esta es la noticia N°3</h3>
-                <p>Este listado de cosas importantes no estará ordenado</p>
-
-                <ul>
-                    <li>Este es un elemento</li>
-                    <li>Este es un elemento adicional</li>
-                    <li>Este es otro elemento adicional</li>
-                </ul>
-            </article>
-        </section>
+      <div class="contenedor-imagen">
+        <img
+          class="imagen-principal"
+          src="assets/img/Home-candado.png"
+          alt="Pagina con candado"
+        />
+      </div>
     </main>
-
-    <footer>
-        <p>
-            Este es el footer de mi página. Ahora voy a poner unos enlaces
-
-        </p>
-
-        <a href="./contacto.html">Formulario de Contacto</a>
-
-    </footer>
-
-    <body>
-
+  </body>
 </html>
