@@ -1,3 +1,11 @@
+
+@font-face {
+    font-family: "Satoshi";
+    src: url("../assets/Fonts/Satoshi/Satoshi-Variable.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
 body {
   margin: 0;
   padding: 0;
@@ -9,38 +17,53 @@ body {
   justify-content: space-between;
   padding: 1.5rem 2rem;
   background-color: #f1f1f1;
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
 }
 
 .logo {
   display: flex;
   align-items: center;
+  margin-left: 1rem;
+}
+
+.logo-imagen {
+  width: 120px;
+  height: auto;
 }
 
 .navegacion-enlaces {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 3rem;
+  gap: 2rem;
+  margin-left: 10rem;
 }
 .navegacion-enlace {
   text-decoration: none;
   color: black;
-  font-family: poppins, sans-serif;
+  font-family: "Poppins", sans-serif;
   padding: 0.5rem 1rem;
   border-radius: 8px;
   font-weight: 500;
+  font-size: 0.9rem;
 }
 .navegacion-enlace:hover {
   background-color: black;
   color: white;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .contenedor-general {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 2.5rem 4rem;
+  padding: 3rem 4rem;
+}
+
+.contenedor-texto {
+  margin-left: 4rem;
+  margin-right: 4rem;
 }
 
 .encabezado-principal {
@@ -48,32 +71,43 @@ body {
   padding: 0.5rem 1rem;
   border-radius: 23px;
   max-width: fit-content;
-  margin-bottom: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  color;: #222222
 }
 
 .texto-principal {
-  font-size: 5.62rem;
-  font-family: poppins, sans-serif;
-  font-weight: 700;
+  font-size: 5.5rem;
+  font-family: "Satoshi", sans-serif;
+  font-weight: 800;
   margin-bottom: 2rem;
 }
 
 .texto-amarillo {
   background-color: #ffff00;
+  font-family: "Satoshi", sans-serif;
   padding: 0.5rem 1.4rem 1rem;
   border-radius: 418px;
   align-items: center;
   max-width: fit-content;
-  margin-top: 1.5rem;
+  margin-top: 1rem;
+  font-size: 5rem;
+  font-weight: 800;
+  margin-left: -1rem;
 }
 .slogan {
-  font-size: 1.8rem;
-  font-family: poppins, sans-serif;
+  font-size: 1.5rem;
+  font-family: "Satoshi", sans-serif;
   font-weight: 500;
   color: #676767;
+  line-height: 1.2;
 }
 
 .imagen-principal {
-  width: 450px;
+  width: 400px;
   height: auto;
+}
+
+* {
+  font-family: "Satoshi", sans-serif !important;
 }
