@@ -46,7 +46,7 @@ body {
   padding: 0.5rem 1rem;
   border-radius: 8px;
   font-weight: 500;
-  font-size: 0.9rem;
+  font-size: 1rem;
 }
 .navegacion-enlace:hover {
   background-color: black;
@@ -73,13 +73,13 @@ body {
   max-width: fit-content;
   margin-bottom: 1rem;
   font-weight: 500;
-  color;: #222222
+  color: #222222
 }
 
 .texto-principal {
   font-size: 5.5rem;
   font-family: "Satoshi", sans-serif;
-  font-weight: 800;
+  font-weight: 900;
   margin-bottom: 2rem;
 }
 
@@ -92,7 +92,7 @@ body {
   max-width: fit-content;
   margin-top: 1rem;
   font-size: 5rem;
-  font-weight: 800;
+  font-weight: 900;
   margin-left: -1rem;
 }
 .slogan {
