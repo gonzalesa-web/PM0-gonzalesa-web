@@ -9,10 +9,10 @@ const passGenDOM = () => {
       const contrasena = document.querySelector("#contrasena")
       
       const checkLong = checkLongitud(longitud)
-      if(typeof checkLong !== "string" ) return
-      if(typeof checkLong === "string" && longitud === "") return alert(checkLong)
-      if(checkLong.includes("la longitud recibida no es valida")) return alert(checkLong)    
-      if(checkLong.includes("longitud debe ser")) return alert(checkLong)    
+      if(checkLong !== true) {
+        alert(checkLong)
+        return
+      }    
       
       const result =  generarContrasena(longitud, especiales, numeros, mayusculas)
       contrasena.innerText = result

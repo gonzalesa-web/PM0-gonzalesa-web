@@ -1,21 +1,245 @@
 /******/ (() => { // webpackBootstrap
 /******/ 	var __webpack_modules__ = ({
 
-/***/ "../02. JS Bases/generadorContrasenas.js":
+/***/ "../02. JS Bases/generadorContrasenas.js"
 /*!***********************************************!*\
   !*** ../02. JS Bases/generadorContrasenas.js ***!
   \***********************************************/
-/***/ (() => {
+(module) {
 
-throw new Error("Module parse failed: Unexpected token (18:6)\nYou may need an appropriate loader to handle this file type, currently no loaders are configured to process this file. See https://webpack.js.org/concepts#loaders\n|   var caracteresDisponibles = null;\n| \n>   if () {\n|       \n|   }");
+function checkLongitud(longitud) {
 
-/***/ }),
+  if(longitud === '') return "debe ingresar la longitud"
+  if(typeof longitud !== "string") return "La longitud recibida no es válida";
 
-/***/ "../03. JS Bucles/cajaFuerte.js":
+  var longitudNum = parseInt(longitud);
+
+  if (longitudNum < 3) return "La longitud debe ser mayor o igual a 3"
+  if (longitudNum > 10) return "La longitud debe ser menor o igual a 10"
+
+  return true;
+}
+
+function generarContrasena(longitud, incluirEspeciales, incluirNumeros, incluirMayusculas ) {
+  
+  var letras = "abcdefghijklmnopqrstuvwxyz";
+
+  var numeros = "0123456789";
+
+  var especiales = "!@#$%&*()[]{}></?";
+
+  var letrasMayusculas = letras.toUpperCase()
+
+  var caracteresDisponibles = letras; 
+
+  if (incluirEspeciales) {
+      caracteresDisponibles = caracteresDisponibles + especiales
+  }
+
+  if (incluirNumeros) {
+      caracteresDisponibles = caracteresDisponibles + numeros     
+  }
+
+  if (incluirMayusculas) {
+      caracteresDisponibles = caracteresDisponibles + letrasMayusculas
+  }
+
+  var contrasena = '';
+
+  if (longitud >= 3) {
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+    
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+  }
+
+    if (longitud >= 4) {
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+  }
+    if (longitud >= 5) {
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+  }
+      if (longitud >= 6) {
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+  }
+    if (longitud >= 7) {
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+  }
+      if (longitud >= 8) {
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+  }
+    if (longitud >= 9) {
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+  }
+    if (longitud >= 10) {
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+
+    var numAleatorio = Math.random()
+    var longitudCaracteresDisponibles = caracteresDisponibles.length;
+    var multiAleatorioYLongCaracDispo = numAleatorio * longitudCaracteresDisponibles;
+    var valorEntero = Math.floor(multiAleatorioYLongCaracDispo);
+    var caracter = caracteresDisponibles.charAt(valorEntero);
+    contrasena = contrasena + caracter;
+  }
+  return "Contraseña generada: " + contrasena;
+}
+
+// <------- NO TOCAR -------->
+module.exports = {
+  checkLongitud,
+  generarContrasena,
+};
+
+/***/ },
+
+/***/ "../03. JS Bucles/cajaFuerte.js"
 /*!**************************************!*\
   !*** ../03. JS Bucles/cajaFuerte.js ***!
   \**************************************/
-/***/ ((module) => {
+(module) {
 
 function cajaFuerte(codigoSecreto, cantidadIntentos){
   /* TU CODIGO */
@@ -42,13 +266,13 @@ module.exports = {
   validarNumerosRepetidos
 }
 
-/***/ }),
+/***/ },
 
-/***/ "../04. JS Arrays/monitoreoActividad.js":
+/***/ "../04. JS Arrays/monitoreoActividad.js"
 /*!**********************************************!*\
   !*** ../04. JS Arrays/monitoreoActividad.js ***!
   \**********************************************/
-/***/ ((module) => {
+(module) {
 
 // <------- Arreglo de actividades sospechozas -----> modificar el valor de ser necesario
 var actividadesSospechozas = null
@@ -86,13 +310,13 @@ module.exports = {
 
 
 
-/***/ }),
+/***/ },
 
-/***/ "../05. JS Objetos/gestionUsuarios.js":
+/***/ "../05. JS Objetos/gestionUsuarios.js"
 /*!********************************************!*\
   !*** ../05. JS Objetos/gestionUsuarios.js ***!
   \********************************************/
-/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+(module, __unused_webpack_exports, __webpack_require__) {
 
 // <----- NO TOCAR ------->
 const { perfiles } = __webpack_require__(/*! ../build/js/perfiles.js */ "./js/perfiles.js")
@@ -126,13 +350,13 @@ module.exports = {
 
 
 
-/***/ }),
+/***/ },
 
-/***/ "./js/cajaFuerteDOM.js":
+/***/ "./js/cajaFuerteDOM.js"
 /*!*****************************!*\
   !*** ./js/cajaFuerteDOM.js ***!
   \*****************************/
-/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+(module, __unused_webpack_exports, __webpack_require__) {
 
 const { cajaFuerte,desbloquearCajaFuerte,validarNumerosRepetidos} = __webpack_require__(/*! ../../03. JS Bucles/cajaFuerte.js */ "../03. JS Bucles/cajaFuerte.js")
 
@@ -203,13 +427,13 @@ module.exports = {
   cajaFuerteDOM
 }
 
-/***/ }),
+/***/ },
 
-/***/ "./js/genContrasenasDOM.js":
+/***/ "./js/genContrasenasDOM.js"
 /*!*********************************!*\
   !*** ./js/genContrasenasDOM.js ***!
   \*********************************/
-/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+(module, __unused_webpack_exports, __webpack_require__) {
 
 const {checkLongitud , generarContrasena } = __webpack_require__(/*! ../../02. JS Bases/generadorContrasenas.js */ "../02. JS Bases/generadorContrasenas.js")
 
@@ -222,10 +446,10 @@ const passGenDOM = () => {
       const contrasena = document.querySelector("#contrasena")
       
       const checkLong = checkLongitud(longitud)
-      if(typeof checkLong !== "string" ) return
-      if(typeof checkLong === "string" && longitud === "") return alert(checkLong)
-      if(checkLong.includes("la longitud recibida no es valida")) return alert(checkLong)    
-      if(checkLong.includes("longitud debe ser")) return alert(checkLong)    
+      if(checkLong !== true) {
+        alert(checkLong)
+        return
+      }    
       
       const result =  generarContrasena(longitud, especiales, numeros, mayusculas)
       contrasena.innerText = result
@@ -239,13 +463,13 @@ module.exports = {
   passGenDOM
 }
 
-/***/ }),
+/***/ },
 
-/***/ "./js/gestionUsuariosDOM.js":
+/***/ "./js/gestionUsuariosDOM.js"
 /*!**********************************!*\
   !*** ./js/gestionUsuariosDOM.js ***!
   \**********************************/
-/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+(module, __unused_webpack_exports, __webpack_require__) {
 
 const { asistente } = __webpack_require__(/*! ../../05. JS Objetos/gestionUsuarios.js */ "../05. JS Objetos/gestionUsuarios.js")
 
@@ -334,13 +558,13 @@ module.exports = {
     gestionUsuariosDOM 
 }
 
-/***/ }),
+/***/ },
 
-/***/ "./js/monitoreoActividadDOM.js":
+/***/ "./js/monitoreoActividadDOM.js"
 /*!*************************************!*\
   !*** ./js/monitoreoActividadDOM.js ***!
   \*************************************/
-/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+(module, __unused_webpack_exports, __webpack_require__) {
 
 const { agregarActividad, eliminarActividad, filtrarActividadesPorRiesgo, generarReporteDeActividades } = __webpack_require__(/*! ../../04. JS Arrays/monitoreoActividad.js */ "../04. JS Arrays/monitoreoActividad.js")
 
@@ -414,13 +638,13 @@ module.exports = {
     monitoreoActividadDOM 
 }
 
-/***/ }),
+/***/ },
 
-/***/ "./js/perfiles.js":
+/***/ "./js/perfiles.js"
 /*!************************!*\
   !*** ./js/perfiles.js ***!
   \************************/
-/***/ ((module) => {
+(module) {
 
 var perfiles = [
   { usuario: "Alice", codigo: 1234, nivel_de_autorizacion: "bajo", antiguedad: 12 },
@@ -444,7 +668,7 @@ module.exports = {
   perfiles
 }
 
-/***/ })
+/***/ }
 
 /******/ 	});
 /************************************************************************/
@@ -457,6 +681,12 @@ module.exports = {
 /******/ 		var cachedModule = __webpack_module_cache__[moduleId];
 /******/ 		if (cachedModule !== undefined) {
 /******/ 			return cachedModule.exports;
+/******/ 		}
+/******/ 		// Check if module exists (development only)
+/******/ 		if (__webpack_modules__[moduleId] === undefined) {
+/******/ 			var e = new Error("Cannot find module '" + moduleId + "'");
+/******/ 			e.code = 'MODULE_NOT_FOUND';
+/******/ 			throw e;
 /******/ 		}
 /******/ 		// Create a new module (and put it into the cache)
 /******/ 		var module = __webpack_module_cache__[moduleId] = {

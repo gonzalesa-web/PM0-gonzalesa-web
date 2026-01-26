@@ -3,11 +3,12 @@ function checkLongitud(longitud) {
   if(longitud === '') return "debe ingresar la longitud"
   if(typeof longitud !== "string") return "La longitud recibida no es válida";
 
-  if (longitud < 3) return "La longitud debe ser mayor o igual a 3"
-  if (longitud > 10) return "La longitud debe ser menor o igual a 10"
+  var longitudNum = parseInt(longitud);
 
-    if (longitud < 3) return "La longitud debe ser mayor o igual a 3"
-    if (longitud > 10) return "La longitud debe ser menor o igual a 10"
+  if (longitudNum < 3) return "La longitud debe ser mayor o igual a 3"
+  if (longitudNum > 10) return "La longitud debe ser menor o igual a 10"
+
+  return true;
 }
 
 function generarContrasena(longitud, incluirEspeciales, incluirNumeros, incluirMayusculas ) {
